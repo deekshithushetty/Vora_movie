@@ -1,0 +1,51 @@
+.favorites {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+/* Header */
+.favorites-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.favorites-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.favorites-header p {
+  color: #666;
+  margin-top: 6px;
+}
+
+/* Empty State */
+.favorites-empty {
+  text-align: center;
+  padding: 120px 20px;
+  color: #555;
+}
+
+.favorites-empty h2 {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+/* Movie Grid (inherits MovieCard polish) */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 28px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .favorites {
+    padding: 24px 14px 60px;
+  }
+
+  .favorites-header h1 {
+    font-size: 1.6rem;
+  }
+}

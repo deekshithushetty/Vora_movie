@@ -1,0 +1,38 @@
+:root {
+  --primary: #fc6969;
+  --bg: #d3d3d3;
+  --white: #ffffff;
+  --text: #222;
+  --muted: #777;
+  --radius: 14px;
+  --shadow: 0 10px 25px rgba(0,0,0,0.08);
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+.page-wrapper {
+  animation: pageFade 0.35s ease;
+}
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+

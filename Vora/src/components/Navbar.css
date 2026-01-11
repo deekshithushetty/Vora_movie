@@ -1,0 +1,138 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 24px;
+  padding: 14px 32px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+/* Logo */
+.logo {
+  text-decoration: none;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.logo-accent {
+  color: #fc6969;
+  margin-left: 4px;
+}
+
+/* Search */
+.search-box {
+  position: relative;
+  max-width: 420px;
+  width: 100%;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px 38px 10px 14px;
+  border-radius: 24px;
+  border: 1px solid #d3d3d3;
+  font-size: 0.95rem;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: #fc6969;
+  box-shadow: 0 0 0 3px rgba(252, 105, 105, 0.2);
+}
+
+/* Clear Button */
+.clear-btn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #888;
+}
+
+.clear-btn:hover {
+  color: #fc6969;
+}
+
+/* Suggestions */
+.suggestions {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  list-style: none;
+  padding: 6px 0;
+  margin: 0;
+  max-height: 240px;
+  overflow-y: auto;
+  z-index: 100;
+}
+
+.suggestions li {
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.suggestions li:hover,
+.suggestions li:focus {
+  background-color: rgba(252, 105, 105, 0.1);
+  outline: none;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #444;
+  position: relative;
+}
+
+.nav-links a:hover {
+  color: #fc6969;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #fc6969;
+  transition: width 0.25s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .nav-links {
+    justify-content: center;
+  }
+}

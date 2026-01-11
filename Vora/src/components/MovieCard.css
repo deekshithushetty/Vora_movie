@@ -1,0 +1,65 @@
+/* Root Card */
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+/* Hover & Focus */
+.movie-card:hover,
+.movie-card:focus-visible {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(252, 105, 105, 0.25);
+}
+
+/* Image Wrapper */
+.movie-card__image-wrapper {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  background-color: #d3d3d3;
+}
+
+.movie-card__image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Content */
+.movie-card__content {
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Title */
+.movie-card__title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111;
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* Rating */
+.movie-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #fc6969;
+}
+
+/* Accessibility */
+.movie-card:focus-visible {
+  outline: 3px solid #fc6969;
+  outline-offset: 3px;
+}
